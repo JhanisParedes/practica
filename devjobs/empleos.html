@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevJobs | Resultados de Búsqueda</title>
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/empleos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">DevJobs</div>
+            <nav class="nav-links">
+                <a href="index.html">Buscar</a>
+                <a href="#">Empleos</a>
+                <a href="#">Empresas</a>
+                <a href="#">Salarios</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn btn-primary">Publicar un empleo</button>
+                <button class="btn btn-secondary">Iniciar sesión</button>
+                <div class="profile">
+                    <button class="btn btn-cv">Subir CV</button>
+                    <div class="avatar-info">
+                        <span class="full-name">Paredes Llanos Jhanis Verónica</span>
+                        <img src="avatar.jpg" alt="Avatar del usuario" class="avatar">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <main class="empleos-main">
+        <div class="header-empleos">
+            <div class="container">
+                <h1 class="empleos-title">Encuentra tu próximo trabajo</h1>
+                <p class="empleos-subtitle">Explora miles de oportunidades en el sector tecnológico.</p>
+
+                <div class="search-and-filters">
+                    <div class="main-search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Buscar por cargos, empresas o palabras clave...">
+                        <button class="btn btn-primary">Buscar</button>
+                    </div>
+                    
+                    <div class="filter-selectors">
+                        <select name="tecnologia">
+                            <option value="">Tecnología</option>
+                            <option value="react">React</option>
+                            <option value="node">Node.js</option>
+                        </select>
+                        <select name="ubicacion">
+                            <option value="">Ubicación</option>
+                            <option value="remoto">Remoto</option>
+                            <option value="chile">Chile</option>
+                        </select>
+                        <select name="contrato">
+                            <option value="">Tipo de contrato</option>
+                            <option value="full-time">Tiempo Completo</option>
+                            <option value="part-time">Medio Tiempo</option>
+                        </select>
+                        <select name="experiencia">
+                            <option value="">Nivel de experiencia</option>
+                            <option value="junior">Junior</option>
+                            <option value="senior">Senior</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container results-container">
+            <h2>Resultados de búsqueda</h2>
+
+            <div class="job-listings">
+                
+                <article class="job-card">
+                    <div class="job-header">
+                        <h3 class="job-title"><a href="detalle-empleo.html">Ingeniero de Software</a></h3>
+                        <p class="job-meta">Microsoft | Remoto</p>
+                    </div>
+                    <p class="job-description">Liderar la implementación de nuevas funcionalidades. Buscamos un profesional con experiencia en desarrollo de aplicaciones escalables...</p>
+                    <div class="job-footer">
+                        <span class="job-tag">Full-Time</span>
+                        <span class="job-tag">Senior</span>
+                        <button class="btn btn-primary btn-sm">Aplicar</button>
+                    </div>
+                </article>
+
+                <article class="job-card">
+                    <div class="job-header">
+                        <h3 class="job-title"><a href="detalle-empleo.html">Analista de Datos</a></h3>
+                        <p class="job-meta">DevJobs Corp. | Santiago</p>
+                    </div>
+                    <p class="job-description">Serás el pilar de datos en la toma de decisiones. Analizarás grandes conjuntos de datos y transformarás la información en estrategias accionables...</p>
+                    <div class="job-footer">
+                        <span class="job-tag">Part-Time</span>
+                        <span class="job-tag">Junior</span>
+                        <button class="btn btn-primary btn-sm">Aplicar</button>
+                    </div>
+                </article>
+
+                <article class="job-card">
+                    <div class="job-header">
+                        <h3 class="job-title"><a href="detalle-empleo.html">Desarrollador de Aplicaciones Móviles</a></h3>
+                        <p class="job-meta">Mobile Angel | Chile</p>
+                    </div>
+                    <p class="job-description">Desarrollo de nuevas funcionalidades y mantenimiento de aplicaciones móviles. Se requiere experiencia en React Native o Flutter...</p>
+                    <div class="job-footer">
+                        <span class="job-tag">Full-Time</span>
+                        <span class="job-tag">Mid-Level</span>
+                        <button class="btn btn-primary btn-sm">Aplicar</button>
+                    </div>
+                </article>
+
+                <article class="job-card">
+                    <div class="job-header">
+                        <h3 class="job-title"><a href="detalle-empleo.html">Ingeniero de DevOps</a></h3>
+                        <p class="job-meta">TechFlow | Remoto</p>
+                    </div>
+                    <p class="job-description">Te unirás a un equipo de DevOps con experiencia en la gestión de infraestructuras en la nube, automatización de CI/CD y despliegue de microservicios...</p>
+                    <div class="job-footer">
+                        <span class="job-tag">Full-Time</span>
+                        <span class="job-tag">Senior</span>
+                        <button class="btn btn-primary btn-sm">Aplicar</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="pagination">
+                <a href="#" class="page-link disabled"><i class="fas fa-chevron-left"></i></a>
+                <a href="#" class="page-link active">1</a>
+                <a href="#" class="page-link">2</a>
+                <a href="#" class="page-link">3</a>
+                <a href="#" class="page-link"><i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 DevJobs. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

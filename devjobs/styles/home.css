@@ -1,0 +1,140 @@
+.hero-section {
+
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('../background-hero.jpg') no-repeat center center; 
+
+    background-size: cover;
+    color: var(--color-light);
+    padding: 100px 0 150px 0; 
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-lg);
+}
+
+.search-bar {
+    display: flex;
+    justify-content: center;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--color-light);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.search-bar input {
+    flex-grow: 1;
+    padding: var(--spacing-md);
+    border: none;
+    font-size: 1rem;
+    outline: none;
+}
+
+.btn-search {
+    background-color: var(--color-primary);
+    color: var(--color-light);
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border-radius: 0;
+}
+
+.btn-search:hover {
+    background-color: var(--color-secondary);
+}
+
+
+.why-devjobs {
+    padding: var(--spacing-lg) 0;
+    text-align: center;
+    background-color: var(--color-light);
+}
+
+.why-devjobs h2 {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.section-description {
+    font-size: 1.1rem;
+    color: var(--color-dark);
+    margin-bottom: var(--spacing-lg);
+}
+
+.cards-container {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: space-between;
+    margin-top: var(--spacing-lg);
+}
+
+.card {
+    flex: 1;
+    padding: var(--spacing-lg);
+    background-color: var(--color-gray);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.card .icon {
+    font-size: 3rem;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.card h3 {
+    margin-bottom: var(--spacing-sm);
+}
+
+.footer {
+    background-color: var(--color-dark);
+    color: var(--color-text-light);
+    text-align: center;
+    padding: var(--spacing-md) 0;
+}
+@media (max-width: 768px) {
+   .hero-section {
+        padding: 50px 0 70px 0;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    .search-bar {
+        flex-direction: column;
+        max-width: 95%;
+    }
+    
+    .search-bar input {
+        border-radius: 8px 8px 0 0;
+    }
+    
+    .btn-search {
+        width: 100%;
+        border-radius: 0 0 8px 8px;
+    }
+.cards-container {
+        flex-direction: column; 
+        gap: var(--spacing-sm);
+    }
+    
+    .card {
+        padding: var(--spacing-md);
+    }
+    
+    .why-devjobs h2 {
+        font-size: 2rem;
+    }
+}
